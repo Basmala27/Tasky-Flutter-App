@@ -1,0 +1,22 @@
+<!-- Placeholder icon - Replace with actual app icon -->
+<!-- This is a simple SVG placeholder for flutter_launcher_icons -->
+<!-- Convert this to PNG (1024x1024) for best results -->
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="1024" height="1024" rx="200" fill="#6C63FF"/>
+  
+  <!-- Checkmark circle -->
+  <circle cx="512" cy="512" r="350" fill="white" fill-opacity="0.2"/>
+  
+  <!-- Checkmark -->
+  <path d="M380 520 L470 610 L650 430" 
+        stroke="white" 
+        stroke-width="60" 
+        stroke-linecap="round" 
+        stroke-linejoin="round" 
+        fill="none"/>
+  
+  <!-- Task lines decoration -->
+  <line x1="300" y1="750" x2="724" y2="750" stroke="white" stroke-width="30" stroke-linecap="round" opacity="0.5"/>
+  <line x1="300" y1="820" x2="600" y2="820" stroke="white" stroke-width="30" stroke-linecap="round" opacity="0.3"/>
+</svg>
